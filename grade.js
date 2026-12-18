@@ -12,7 +12,7 @@ else if (score >=81) {
 else if (score >=71) {
     grade = "C";
 }
-else if (score >=61) {
+else if (score >=51) {
     grade = "D";
 }
 else {
@@ -39,6 +39,6 @@ case "D":
     console.log("You need more practice!");
     break;
 case "F":
-    console.log("keep practicing!");
+    console.log("Failed!");
     break;
 }
