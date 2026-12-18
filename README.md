@@ -23,3 +23,14 @@ score: 91
 grade: A
 result: passed
 Excellent!
+
+
+##TestResults
+
+| Score | expected grade |program output
+|---|---|---|
+|0 |F|Failed, not passed|
+|50|F|Failed, not passed|
+|51|F|Failed, passed!|
+|91|A|Excellent! passed|
+|100|A|Excellent!passed|
