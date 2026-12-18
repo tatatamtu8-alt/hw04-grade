@@ -41,4 +41,6 @@ case "D":
 case "F":
     console.log("Failed!");
     break;
+default: {
+    console.log("invalid grade")
 }
