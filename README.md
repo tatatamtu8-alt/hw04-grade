@@ -29,8 +29,8 @@ Excellent!
 
 | Score | expected grade |program output
 |---|---|---|
-|0 |F|Failed! not passed|
-|50|F|Failed! not passed|
+|0 |F|You failed! not passed|
+|50|F|You failed! not passed|
 |51|D|You need more practice! passed|
 |91|A|Excellent! passed|
 |100|A|Excellent!passed|
