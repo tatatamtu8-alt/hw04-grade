@@ -5,19 +5,19 @@ result: passed
 Excellent!
 PS C:\Users\PC> node grade.js
 score: 51
-grade: F
+grade: D
 result: passed
-keep practicing!
+You need more practice!
 PS C:\Users\PC> node grade.js
 score: 50
 grade: F
 result: not passed
-keep practicing!
+you failed!
 PS C:\Users\PC> node grade.js
 score: 0
 grade: F
 result: not passed
-keep practicing!
+you failed!
 PS C:\Users\PC> 
 score: 91
 grade: A
@@ -29,8 +29,8 @@ Excellent!
 
 | Score | expected grade |program output
 |---|---|---|
-|0 |F|Failed, not passed|
-|50|F|Failed, not passed|
-|51|F|Failed, passed!|
+|0 |F|Failed! not passed|
+|50|F|Failed! not passed|
+|51|D|You need more practice! passed|
 |91|A|Excellent! passed|
 |100|A|Excellent!passed|
